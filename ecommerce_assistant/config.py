@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = Path(os.getenv("ECOM_DB_PATH", ROOT / "data" / "thelook.duckdb"))
 
 # The theLook eCommerce CSV export the database is built from (one file per table, no extension).
-CSV_DIR = Path(os.getenv("ECOM_CSV_DIR", ROOT.parent / "workhelio_demo_ecommerce_data"))
+CSV_DIR = Path(os.getenv("ECOM_CSV_DIR", ROOT.parent / "thelook_csv"))
 
 # Parquet copies of the tables, published to the Hugging Face bucket the evaluator reads:
 #   uv run python -m ecommerce_assistant.setup_db parquet
