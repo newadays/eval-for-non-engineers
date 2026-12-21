@@ -1,0 +1,11 @@
+{
+  "built_at": "2026-12-17T16:54:58+00:00",
+  "source": "theLook eCommerce CSV export",
+  "row_counts": {
+    "orders": 125620,
+    "order_items": 182001,
+    "products": 29120,
+    "inventory_items": 492006,
+    "distribution_centers": 10
+  }
+}

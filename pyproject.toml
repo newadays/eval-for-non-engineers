@@ -1,0 +1,22 @@
+[project]
+name = "ecommerce-assistant"
+version = "0.1.0"
+description = "eCommerce Assistant agent backed by a local DuckDB copy of the theLook eCommerce data"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=1.0",
+    "langchain-openai>=1.0",
+    "python-dotenv>=1.0",
+    "pandas>=2.0",
+    "ipykernel>=6.0",
+    "langgraph-cli[inmem]>=0.4.43",
+    "duckdb>=1.0",
+    "typesafe-sdk>=0.7.5",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ecommerce_assistant"]

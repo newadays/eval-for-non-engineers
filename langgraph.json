@@ -1,0 +1,10 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "ecommerce_assistant": "./ecommerce_assistant/agent.py:agent",
+    "ecommerce_assistant_v1": "./ecommerce_assistant/agent.py:agent_v1",
+    "ecommerce_assistant_v2": "./ecommerce_assistant/agent.py:agent_v2",
+    "ecommerce_assistant_v3": "./ecommerce_assistant/agent.py:agent_v3"
+  },
+  "env": ".env"
+}

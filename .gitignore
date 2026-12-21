@@ -1,0 +1,43 @@
+# --- Secrets ---------------------------------------------------------------
+# API keys live in .env; only the empty template is committed
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+service-account*.json
+secrets.*
+.netrc
+
+# --- Python ----------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Notebooks -------------------------------------------------------------
+.ipynb_checkpoints/
+
+# --- Local tool state ------------------------------------------------------
+# LangGraph dev server: local threads, chat history and run state
+.langgraph_api/
+# VS Code extension runtime (telemetry hooks with local machine paths)
+.github/modernize/
+.vscode/
+.idea/
+.DS_Store
+
+# --- Data build leftovers ----------------------------------------------------
+# A half-built database from an interrupted setup_db run
+data/*.duckdb.tmp
+*.duckdb.wal
