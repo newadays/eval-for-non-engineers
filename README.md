@@ -2,7 +2,7 @@
 
 Understand generative AI agents, evals, and how they work, in 15 minutes.
 
-This repo is the companion code for the Medium article *Evals for Non-engineers*. Most eval tutorials are written by engineers and get deep into the weeds. This one is for analysts, product managers and anyone else who wants to understand how an AI agent is tested and improved, using a small, realistic example.
+This repo is the companion code for the Medium article [*Evals for Non-engineers*](https://medium.com/@gbenga-awodokun/evals-for-non-engineers-1888d8e212cb). Most eval tutorials are written by engineers and get deep into the weeds. This one is for analysts, product managers and anyone else who wants to understand how an AI agent is tested and improved, using a small, realistic example.
 
 ## The example: an eCommerce Assistant
 
